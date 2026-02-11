@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Clicker Game</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Clicker Game</h1>
+    </header>
+
+    <div id="score">
+      Score : <span id="score-value">0</span>
+    </div>
+
+    <button id="clicker"></button>
+
+    <div id="upgrades">
+      <button id="upgrade-click">
+        +0.5 par clic (Coût : <span id="click-cost">10</span>)
+      </button>
+
+      <button id="upgrade-idle" >
+        +0.2 par sec (Coût : <span id="idle-cost">100</span>)
+      </button>
+
+      <button id="upgrade-auto" >
+        Auto-click (Coût : <span id="auto-cost">1000</span>)
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
